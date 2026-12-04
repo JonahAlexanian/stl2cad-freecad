@@ -2,7 +2,7 @@
 
 **Reviewer:** mnesarco (2026-11-22)  
 **Full review:** `docs/freecad-addons-review-213-email.md`  
-**Issue:** https://github.com/FreeCAD/Addons/issues/213  
+**Issue:** https://github.com/FreeCAD/Addons/issues/213 — **CLOSED 2026-12-03** via [#229](https://github.com/FreeCAD/Addons/issues/229)  
 
 **Rule:** Fix **one item at a time**. Change status only when implemented and verified; then note the commit/date in the session log.
 
@@ -29,8 +29,8 @@
 | 14 | **fixed** | Remove `<subdirectory>` from `package.xml` |
 | 15 | **fixed** | README URL → raw.githubusercontent.com |
 | 16 | **fixed** | Add author, tags, pythonmin to manifest |
-| 24 | open | README: privacy table, limitations, SECURITY link (**SECURITY link done**) |
-| 25 | **in progress** | pyproject + CHANGELOG done; release tag pending push |
+| 24 | **fixed** | README: privacy table, limitations, SECURITY link |
+| 25 | **fixed** | v0.1.2 on GitHub (`c245447` + tag `v0.1.2`) |
 | 26 | **fixed** | .gitignore dev artifacts |
 | 27 | **fixed** (init.py) | Remove `init.py`, stale public notes |
 | 29 | open | Single version source of truth |
@@ -63,7 +63,7 @@
 | 20 | **fixed** | Per-instance event queue |
 | 21 | open | Translations |
 | 22 | open | Preview palette colors |
-| 28 | **in progress** | Layout verify script updated; CI still open (#11) |
+| 28 | **fixed** | Layout verify in CI scripts; **GitHub Actions yaml local only** (token lacks `workflow` scope) |
 
 ---
 
@@ -100,3 +100,5 @@ Plus manual smoke: consent yes/no, Save after preview fail, padded STL; document
 | 2026-11-22 | Saved review email; created tracker; **29 items = open**. |
 | 2026-11-22 | **#1** consent + README privacy table — `consent.py`, prefs page, `_request` guard. |
 | 2026-11-22 | Owner smoke **#1** on Windows: dialog on Convert; No stops; Yes uploads and converts. |
+| 2026-11-22 | Pushed **v0.1.2** to GitHub (`main` @ `c245447`). |
+| 2026-12-03 | **Accepted** — chennes “Looks good”; #213 closed via #229. Optional: real manifest email. |

@@ -6,13 +6,33 @@ It is free for FreeCAD users. Sponsored by [RAG Box](https://ragbox.llc/) — ge
 
 ## Install
 
-After FreeCAD lists it, open **Tools → Addon Manager**, find **STL2CAD**, and install it. Then switch to the **STL2CAD** workbench.
-
 **Minimum FreeCAD:** 1.0 (`package.xml` → `<freecadmin>1.0.0</freecadmin>`).
 
 **Tested by the maintainer:** FreeCAD **1.0** on Windows (2026-11-22) — workbench, icon, consent, Load STL, Convert. Newer releases may work but are **not** listed as verified unless noted in [docs/verified-freecad.md](docs/verified-freecad.md).
 
 The workbench uses the modern namespaced layout: `freecad/stl2cad/` with `init_gui.py` (see `package.xml`).
+
+### Addon Manager (newer FreeCAD builds)
+
+STL2CAD is in the official [FreeCAD Addon Index](https://github.com/FreeCAD/Addons/blob/main/Data/Index.json) (key **STL2CAD**). On FreeCAD builds that ship the **current** Addon Manager (reads that index), use **Tools → Addon Manager**, **Refresh local cache**, search **STL2CAD**, install, then open the **STL2CAD** workbench.
+
+### FreeCAD 1.0 stable — install from this repo
+
+The **FreeCAD 1.0.0** Addon Manager still loads the [legacy addon list](https://github.com/FreeCAD/FreeCAD-addons) (`.gitmodules`). Index-only addons such as STL2CAD **do not appear** in search there. That is a FreeCAD limitation, not a rejection of the listing.
+
+If search is empty on 1.0, install manually:
+
+1. Download the add-on: [latest release](https://github.com/JonahAlexanian/stl2cad-freecad/releases/latest) zip, or **Code → Download ZIP** on [`main`](https://github.com/JonahAlexanian/stl2cad-freecad).
+2. Unzip so the folder name is `stl2cad-freecad` (the folder that contains `package.xml`).
+3. Move that folder into your FreeCAD **Mod** directory:
+   - **Windows:** `%APPDATA%\FreeCAD\Mod\`
+   - **Linux:** `~/.local/share/FreeCAD/Mod/` (or `~/.FreeCAD/Mod/`)
+   - **macOS:** `~/Library/Application Support/FreeCAD/Mod/`
+4. Quit FreeCAD completely, reopen, and choose the **STL2CAD** workbench.
+
+### Optional — Addon Manager on 1.0 (custom repository)
+
+Power users can add **Edit → Preferences → Addon Manager → Custom repositories**: URL `https://github.com/JonahAlexanian/stl2cad-freecad`, branch `main`, then refresh and install. Most 1.0 users should use the **manual zip** steps above instead.
 
 ## Use
 
